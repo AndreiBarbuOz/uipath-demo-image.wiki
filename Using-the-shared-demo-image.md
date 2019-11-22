@@ -1,5 +1,4 @@
-# Using the shared demo image
-## Setting up a virtual machine
+# Setting up a virtual machine
 The first step is to set up a machine (currently done manually in Azure)
 ## Office set-up
 1. Create an account at https://cdx.transform.microsoft.com/ if you haven't already (My Environments -> Create Tenant)
