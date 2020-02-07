@@ -6,7 +6,13 @@ As some preparation is usually required for demos, these are supported by specia
 3. **Run**: actual demo execution
 4. **Cleanup**: executed after each run. Remove any side effects due to demo execution so preparation can be run again to achieve the same result.
 
-To support this, demos must have an in argument called `Mode`. This argument can have the values `arm` or `run`. Each demo will create two shortcuts, one to run the process with `Mode=arm`, the second runs the demo with `Mode=run`. The prepare and cleanup steps are part of the normal demo execution process.
+### Arming mode
+To support this, demos must have an in argument called `Mode`. This argument, if set to `arm`, will execute the arming code **only**. This is important because users can choose to automatically run a number of demos in arming mode during VM provisioning, which will execute the process with a parameter of `{'Mode':'arm'}`
+
+During normal execution, the process should check whether it has already been armed, and also execute the arming code prior to execution if that is not the case. Whether a demo has been armed or not should be stored in the local config (see below) as a simple boolean value, e.g. `"MyDemo_Init": true`
+
+### Common initialization
+If multiple demos have to perform a common task, it should be extracted into an initialization task that is either automatically executed during VM provisioning, or executed during arming. Initialization tasks should make sure they only execute their actual content once by storing their state in the local config (see below) and checking whether they were already executed, as they may be called by multiple different demos.
 
 ## Local config
-There is a config file called dsf.json that demos can use to communicate with each other. Common arming tasks, such as creating an SAP account, should be extracted into a common prep process that can store its state in dsf.json and only run the arming steps if necessary.
+There is a config file called C:\UiPath\config\dsf.json that demos can use to communicate with each other. It stores some state from the initialization (such as the e-mail address created) and is used to store the arming state of demos.
