@@ -5,6 +5,7 @@ As some preparation is usually required for demos, these are supported by specia
 2. **Prepare**: executed before each demo run. This creates demo data, e.g. creating e-mails
 3. **Run**: actual demo execution
 4. **Cleanup**: executed after each run. Remove any side effects due to demo execution so preparation can be run again to achieve the same result.
+5. **Disarm**: executed once for the VM instance. Clean up any side-effects created in the arming phase or demo execution (such as e-mails being added to your exchange profile)
 
 ### Arming mode
 To support this, demos must have an in argument called `Mode`. This argument, if set to `arm`, will execute the arming code **only**. This is important because users can choose to automatically run a number of demos in arming mode during VM provisioning, which will execute the process with a parameter of `{'Mode':'arm'}`
