@@ -1,21 +1,28 @@
 # Setting up a virtual machine
-The first step is to set up a machine (currently done manually in Azure)
-## Connect to the VM using RDP
-You get the username and password from the admin who created your machine. 
 
-Make sure you connect using a screen resolution of 1920x1080 and leave display scaling at 100% (you can use RDP's zoom feature if you need to make the image larger). This is necessary because some demos include image-based activities that depend on screen resolution.
 ## Office set-up
 1. Create a tenant at https://cdx.transform.microsoft.com/ if you haven't already (My Environments -> Create Tenant)
 2. Note the e-mail address and password
-3. Open Excel on the demo VM
-4. Activate it using the info from step 2
-## Outlook set-up
-Open outlook and connect the e-mail address from **Office set-up**
-## Chrome set-up
-* Open Chrome and enable the UiPath extension
-* Go to google.com and set your search language to English if necessary
+
+## Choose demos to warm up
+Some demos require a significant amount of time to set up. You can choose to run the setup automatically after the VM has been provisioned. Right now, this includes
+* Invoice2SAP
+
+## Provisioning the VM
+Provide the e-mail address and password from the last step along with a list of demos to warm up to your admin. Currently, VMs are created manually on-demand, but we are working on a self-service solution.
+
+## Connect to the VM using RDP
+You get an RDP file along with Windows login information from the admin who created your machine. 
+
+Make sure you connect using a screen resolution of 1920x1080 and leave display scaling at 100% (you can use RDP's zoom feature if you need to make the image larger). This is necessary because some demos may include image-based activities that depend on screen resolution.
+
+## Outlook setup
+Outlook is automatically configured using the e-mail address from step 1
+
+# Orchestrator setup
+Each demo machine automatically gets its own folder in our Presales Orchestrator. This folder contains a number of one-click demos that you can execute from the robot tray alongside some resources such as assets. Later, you will have the option to connect to it using the MS account credentials from step 1
 
 # Running demos
-Most demos are meant to be run using Studio. These are downloaded from github to the C:\UiPath\demos folder when the VM is provisioned. Other demos are available in the environment the robots are connected to automatically, these can be run from Orchestrator or from the Robot Tray depending on the demo.
+Some demos are meant to be run interactively using Studio. These are downloaded from github to the C:\UiPath\demos folder when the VM is provisioned. Other demos are also available in the Orchestrator folder. For details, please refer to each demo's documentation. 
 
-Make sure you run all demos you would like to show at least once before presenting them to a customer so the dependencies are downloaded. 
+As things may sometimes break unexpectedly, it is recommended to familiarize yourself and test all demos before showing them to customers.
