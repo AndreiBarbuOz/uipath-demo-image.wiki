@@ -17,3 +17,6 @@ If multiple demos have to perform a common task, it should be extracted into an 
 
 ## Local config
 There is a config file called C:\UiPath\config\dsf.json that demos can use to communicate with each other. It stores some state from the initialization (such as the e-mail address created) and is used to store the arming state of demos.
+
+## Disarming mode
+When de-provisioning a VM, all demos are run again with `{'Mode': 'disarm'}`. This gives the demo creator the opportunity to clean up any side effects that occurred during arming or execution, such as e-mails being received, Outlook folders being created, files being written, etc.
