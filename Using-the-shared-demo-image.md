@@ -2,9 +2,9 @@
 
 ## Office set-up
 1. Create a tenant at https://cdx.transform.microsoft.com/ if you haven't already 
-1.1 Click on "My Environments" in the top bar
-1.2 Click on "Create Tenant"
-1.3 Select 1 year and an appropriate region, then click on "Create Tenant" in the Microsoft 365 Enterprise Demo Content card
+    1. Click on "My Environments" in the top bar
+    2. Click on "Create Tenant"
+    3. Select 1 year and an appropriate region, then click on "Create Tenant" in the Microsoft 365 Enterprise Demo Content card
 2. Note the e-mail address for "Demo User" and the password
 
 ## Choose demos to warm up
