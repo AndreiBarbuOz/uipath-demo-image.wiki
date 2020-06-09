@@ -15,7 +15,7 @@ Some demos require a significant amount of time to set up. You can choose to run
 If you don't want to auto-arm anything, please enter _DSF_Insights_ for now
 
 ## Registering for presales demo
-Go to our secret demo URL and sign up for an account, then notify an admin that you would like access.
+Go to our secret demo URL and choose Azure under **You can also login with:**
 
 ## Provisioning the VM
 1. Select **Environment Templates** on the left-hand side menu
